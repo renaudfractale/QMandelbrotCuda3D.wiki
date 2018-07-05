@@ -31,7 +31,7 @@ Vous avez besoin de deux logiciels complémentaires :
 ** Il est conseillé pour maillé les fractales filtrées, car l’affichage est limité en terme de nombres de point.
 ** Site officiel : [http://www.meshlab.net/ <span class="underline">http://www.meshlab.net/</span>]
 
-Mode d'emploi :
+= Mode d'emploi :  =
 
 == Installation de QMandelbrotCuda3D ==
 
