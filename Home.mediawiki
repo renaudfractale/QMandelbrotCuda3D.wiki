@@ -1,3 +1,7 @@
+= Official Site Web  =
+wiki : https://wiki.renaud-henry.me/index.php?title=QMandelbrotCuda3D
+
+web site : https://fractale.io/
 = Présentation =
 
 QMandelbrotCuda3D est un logiciel de calcul de fractals à partir des quaternions. Avec quelques paramètres, il crée un nuage de point. Un traitement avec le scripte txt2stl permet de créer le maillage et ainsi obtenir un objet 3D.
